@@ -1,0 +1,4 @@
+"gene","n_variants","pathogenic_n","top_consequence","log2FoldChange","padj","baseMean","odds_ratio","p_adjusted","significant","expression_direction"
+"TP53",14,6,"missense_variant",-2.197,0,461.51440353518,1.259,1,"NO","Down in Tumor"
+"BRCA2",6,1,"missense_variant",-1.894,0,491.264416697151,1.89,1,"NO","Down in Tumor"
+"BRCA1",9,1,"missense_variant",-1.787,0,483.436683082773,Inf,0.0385,"YES","Down in Tumor"
